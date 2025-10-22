@@ -1,0 +1,141 @@
+2025-10-22T15:51:09.790-05:00  INFO 2572 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : Starting ProyectoApplication using Java 21.0.6 with PID 2572 (C:\Users\alum.fial1\Desktop\Proyecto\target\classes started by alum.fial1 in C:\Users\alum.fial1\Desktop\Proyecto)
+2025-10-22T15:51:09.793-05:00  INFO 2572 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-10-22T15:51:10.757-05:00  INFO 2572 --- [Proyecto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-22T15:51:10.861-05:00  INFO 2572 --- [Proyecto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 95 ms. Found 3 JPA repository interfaces.
+2025-10-22T15:51:11.392-05:00  INFO 2572 --- [Proyecto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9090 (http)
+2025-10-22T15:51:11.407-05:00  INFO 2572 --- [Proyecto] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-22T15:51:11.408-05:00  INFO 2572 --- [Proyecto] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-22T15:51:11.488-05:00  INFO 2572 --- [Proyecto] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-22T15:51:11.488-05:00  INFO 2572 --- [Proyecto] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1620 ms
+2025-10-22T15:51:11.724-05:00  INFO 2572 --- [Proyecto] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-22T15:51:11.809-05:00  INFO 2572 --- [Proyecto] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-22T15:51:11.858-05:00  INFO 2572 --- [Proyecto] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-22T15:51:12.216-05:00  INFO 2572 --- [Proyecto] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-22T15:51:12.251-05:00  INFO 2572 --- [Proyecto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-22T15:51:12.692-05:00  INFO 2572 --- [Proyecto] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@20be890d
+2025-10-22T15:51:12.696-05:00  INFO 2572 --- [Proyecto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-22T15:51:13.040-05:00  INFO 2572 --- [Proyecto] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 21.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-22T15:51:14.132-05:00  INFO 2572 --- [Proyecto] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-22T15:51:15.038-05:00  INFO 2572 --- [Proyecto] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-22T15:51:15.515-05:00  WARN 2572 --- [Proyecto] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-22T15:51:16.057-05:00  INFO 2572 --- [Proyecto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9090 (http) with context path '/'
+2025-10-22T15:51:16.076-05:00  INFO 2572 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : Started ProyectoApplication in 7.101 seconds (process running for 8.037)
+2025-10-22T16:01:29.757-05:00  INFO 2572 --- [Proyecto] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-22T16:01:29.763-05:00  INFO 2572 --- [Proyecto] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-22T16:01:29.767-05:00  INFO 2572 --- [Proyecto] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-22T16:01:29.770-05:00  INFO 2572 --- [Proyecto] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-22T16:01:29.799-05:00  INFO 2572 --- [Proyecto] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-22T16:01:35.055-05:00  INFO 9856 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : Starting ProyectoApplication using Java 21.0.6 with PID 9856 (C:\Users\alum.fial1\Desktop\Proyecto\target\classes started by alum.fial1 in C:\Users\alum.fial1\Desktop\Proyecto)
+2025-10-22T16:01:35.057-05:00  INFO 9856 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-10-22T16:01:35.978-05:00  INFO 9856 --- [Proyecto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-22T16:01:36.084-05:00  INFO 9856 --- [Proyecto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 93 ms. Found 3 JPA repository interfaces.
+2025-10-22T16:01:36.619-05:00  INFO 9856 --- [Proyecto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9090 (http)
+2025-10-22T16:01:36.638-05:00  INFO 9856 --- [Proyecto] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-22T16:01:36.638-05:00  INFO 9856 --- [Proyecto] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-22T16:01:36.711-05:00  INFO 9856 --- [Proyecto] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-22T16:01:36.712-05:00  INFO 9856 --- [Proyecto] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1603 ms
+2025-10-22T16:01:36.958-05:00  INFO 9856 --- [Proyecto] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-22T16:01:37.036-05:00  INFO 9856 --- [Proyecto] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-22T16:01:37.074-05:00  INFO 9856 --- [Proyecto] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-22T16:01:37.403-05:00  INFO 9856 --- [Proyecto] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-22T16:01:37.435-05:00  INFO 9856 --- [Proyecto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-22T16:01:37.895-05:00  INFO 9856 --- [Proyecto] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@498a4d62
+2025-10-22T16:01:37.899-05:00  INFO 9856 --- [Proyecto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-22T16:01:38.201-05:00  INFO 9856 --- [Proyecto] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 21.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-22T16:01:39.264-05:00  INFO 9856 --- [Proyecto] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-22T16:01:39.461-05:00  INFO 9856 --- [Proyecto] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-22T16:01:39.922-05:00  WARN 9856 --- [Proyecto] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-22T16:01:40.421-05:00  INFO 9856 --- [Proyecto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9090 (http) with context path '/'
+2025-10-22T16:01:40.429-05:00  INFO 9856 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : Started ProyectoApplication in 5.878 seconds (process running for 6.526)
+2025-10-22T16:06:53.628-05:00  INFO 9856 --- [Proyecto] [http-nio-9090-exec-6] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-22T16:06:53.628-05:00  INFO 9856 --- [Proyecto] [http-nio-9090-exec-6] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-22T16:06:53.629-05:00  INFO 9856 --- [Proyecto] [http-nio-9090-exec-6] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-22T16:10:52.129-05:00  INFO 9856 --- [Proyecto] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-22T16:10:52.135-05:00  INFO 9856 --- [Proyecto] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-22T16:10:52.139-05:00  INFO 9856 --- [Proyecto] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-22T16:10:52.141-05:00  INFO 9856 --- [Proyecto] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-22T16:10:52.157-05:00  INFO 9856 --- [Proyecto] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-22T16:11:13.395-05:00  INFO 5280 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : Starting ProyectoApplication using Java 21.0.6 with PID 5280 (C:\Users\alum.fial1\Desktop\Proyecto\target\classes started by alum.fial1 in C:\Users\alum.fial1\Desktop\Proyecto)
+2025-10-22T16:11:13.398-05:00  INFO 5280 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-10-22T16:11:14.272-05:00  INFO 5280 --- [Proyecto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-22T16:11:14.363-05:00  INFO 5280 --- [Proyecto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 82 ms. Found 3 JPA repository interfaces.
+2025-10-22T16:11:14.931-05:00  INFO 5280 --- [Proyecto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9090 (http)
+2025-10-22T16:11:14.945-05:00  INFO 5280 --- [Proyecto] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-22T16:11:14.945-05:00  INFO 5280 --- [Proyecto] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-22T16:11:15.034-05:00  INFO 5280 --- [Proyecto] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-22T16:11:15.035-05:00  INFO 5280 --- [Proyecto] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1586 ms
+2025-10-22T16:11:15.265-05:00  INFO 5280 --- [Proyecto] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-22T16:11:15.370-05:00  INFO 5280 --- [Proyecto] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-22T16:11:15.417-05:00  INFO 5280 --- [Proyecto] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-22T16:11:15.758-05:00  INFO 5280 --- [Proyecto] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-22T16:11:15.788-05:00  INFO 5280 --- [Proyecto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-22T16:11:16.212-05:00  INFO 5280 --- [Proyecto] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@34cf0e80
+2025-10-22T16:11:16.214-05:00  INFO 5280 --- [Proyecto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-22T16:11:16.506-05:00  INFO 5280 --- [Proyecto] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 21.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-22T16:11:17.569-05:00  INFO 5280 --- [Proyecto] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-22T16:11:17.770-05:00  INFO 5280 --- [Proyecto] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-22T16:11:18.372-05:00  WARN 5280 --- [Proyecto] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-22T16:11:19.001-05:00  INFO 5280 --- [Proyecto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9090 (http) with context path '/'
+2025-10-22T16:11:19.017-05:00  INFO 5280 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : Started ProyectoApplication in 6.131 seconds (process running for 6.785)
+2025-10-22T16:11:37.290-05:00  INFO 5280 --- [Proyecto] [http-nio-9090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-22T16:11:37.291-05:00  INFO 5280 --- [Proyecto] [http-nio-9090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-22T16:11:37.293-05:00  INFO 5280 --- [Proyecto] [http-nio-9090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-10-22T16:13:57.702-05:00  INFO 5280 --- [Proyecto] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-22T16:14:29.550-05:00  INFO 12540 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : Starting ProyectoApplication using Java 21.0.6 with PID 12540 (C:\Users\alum.fial1\Desktop\Proyecto\target\classes started by alum.fial1 in C:\Users\alum.fial1\Desktop\Proyecto)
+2025-10-22T16:14:29.553-05:00  INFO 12540 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-10-22T16:14:30.398-05:00  INFO 12540 --- [Proyecto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-22T16:14:30.489-05:00  INFO 12540 --- [Proyecto] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 3 JPA repository interfaces.
+2025-10-22T16:14:30.980-05:00  INFO 12540 --- [Proyecto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9090 (http)
+2025-10-22T16:14:31.010-05:00  INFO 12540 --- [Proyecto] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-22T16:14:31.010-05:00  INFO 12540 --- [Proyecto] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-22T16:14:31.067-05:00  INFO 12540 --- [Proyecto] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-22T16:14:31.067-05:00  INFO 12540 --- [Proyecto] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1467 ms
+2025-10-22T16:14:31.307-05:00  INFO 12540 --- [Proyecto] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-22T16:14:31.397-05:00  INFO 12540 --- [Proyecto] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-22T16:14:31.428-05:00  INFO 12540 --- [Proyecto] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-22T16:14:31.742-05:00  INFO 12540 --- [Proyecto] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-22T16:14:31.770-05:00  INFO 12540 --- [Proyecto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-22T16:14:32.235-05:00  INFO 12540 --- [Proyecto] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@67b5e613
+2025-10-22T16:14:32.236-05:00  INFO 12540 --- [Proyecto] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-22T16:14:32.545-05:00  INFO 12540 --- [Proyecto] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 21.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-22T16:14:33.630-05:00  INFO 12540 --- [Proyecto] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-22T16:14:33.861-05:00  INFO 12540 --- [Proyecto] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-22T16:14:34.342-05:00  WARN 12540 --- [Proyecto] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-22T16:14:34.865-05:00  INFO 12540 --- [Proyecto] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9090 (http) with context path '/'
+2025-10-22T16:14:34.874-05:00  INFO 12540 --- [Proyecto] [main] c.example.Proyecto.ProyectoApplication   : Started ProyectoApplication in 5.907 seconds (process running for 6.626)
+2025-10-22T16:15:03.355-05:00  INFO 12540 --- [Proyecto] [http-nio-9090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-22T16:15:03.355-05:00  INFO 12540 --- [Proyecto] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-22T16:15:03.356-05:00  INFO 12540 --- [Proyecto] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-22T16:24:00.368-05:00  INFO 12540 --- [Proyecto] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-22T16:24:00.373-05:00  INFO 12540 --- [Proyecto] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-22T16:24:00.377-05:00  INFO 12540 --- [Proyecto] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-22T16:24:00.379-05:00  INFO 12540 --- [Proyecto] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-22T16:24:00.401-05:00  INFO 12540 --- [Proyecto] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
